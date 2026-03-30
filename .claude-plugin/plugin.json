@@ -1,0 +1,8 @@
+{
+  "name": "tutor",
+  "version": "1.0.0",
+  "description": "A Socratic tutor that guides students to understanding through questioning, not lecturing.",
+  "author": {
+    "name": "Ajay"
+  }
+}
