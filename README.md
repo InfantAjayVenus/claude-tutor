@@ -6,7 +6,19 @@ A Socratic tutor plugin for Claude Code. Guides students to understanding throug
 
 ```bash
 git clone https://github.com/InfantAjayVenus/claude-tutor.git
-/plugin install ./claude-tutor
+```
+
+Then in Claude Code, register the local directory as a marketplace and install from it:
+
+```
+/plugin marketplace add ./claude-tutor
+/plugin install tutor
+```
+
+**For development/testing only** (current session, not persisted):
+
+```bash
+claude --plugin-dir ./claude-tutor
 ```
 
 ## Usage

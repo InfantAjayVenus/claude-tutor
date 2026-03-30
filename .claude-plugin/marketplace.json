@@ -1,0 +1,18 @@
+{
+  "name": "ajay-plugins",
+  "owner": {
+    "name": "Ajay"
+  },
+  "metadata": {
+    "description": "Ajay's Claude Code plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tutor",
+      "source": "./",
+      "description": "A Socratic tutor that guides students to understanding through questioning, not lecturing.",
+      "version": "1.0.0"
+    }
+  ]
+}
